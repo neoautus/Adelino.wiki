@@ -1,4 +1,3 @@
-= Adelino
 :page-layout: book
 
 Adelino is an ATmega32U4 development board with integrated ESP-12F module for WiFi capabilities.
