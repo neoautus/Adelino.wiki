@@ -20,6 +20,13 @@ These are Adelino X2 PCBs front and back sides, compared with Adelino X1. They j
 
 image::https://raw.githubusercontent.com/neoautus/Adelino/master/Adelino_X2_PCB.jpg[Adelino X2 PCBs]
 
+== Arduino Platform Support
+
+Arduino Platform and the IDE are supported. Open your Arduino IDE, click on `File` > `Preferences`, and copy below URL to Additional Boards Manager URLs:
+....
+https://raw.githubusercontent.com/neoautus/Adelino/master/Platforms/Arduino/package_adelino_index.json
+....
+
 == Copyright
 
 image:https://i.creativecommons.org/l/by-nd/4.0/88x31.png[]
