@@ -1,5 +1,7 @@
 :page-layout: book
 
+image:https://raw.githubusercontent.com/neoautus/Adelino/master/Docs/adelino_its_alive.gif[]
+
 Adelino is a hybrid development board based on ATmega32U4 and ESP8266 (using ESP-12F WiFi module). It's inspired by Arduino Leonardo and Arduino Yún, with features like:
 
 * *High integration*: ATmega32U4 and ESP8266 have on-board interconnections for Serial, SPI and I2C buses.
