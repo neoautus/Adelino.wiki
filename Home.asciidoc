@@ -35,7 +35,7 @@ image::https://raw.githubusercontent.com/neoautus/Adelino/master/Adelino_X2_PCB.
 
 == Arduino Platform Support
 
-Arduino Platform and the IDE are supported. Open your Arduino IDE, click on `File` > `Preferences`, and copy below URL to Additional Boards Manager URLs:
+Arduino Platform and it's IDE are fully supported. Open your Arduino IDE, click on `File` > `Preferences`, and copy below URL to Additional Boards Manager URLs:
 ....
 http://adelino.cc/package_adelino_index.json
 ....
