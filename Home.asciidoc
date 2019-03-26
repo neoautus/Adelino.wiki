@@ -29,7 +29,7 @@ Adelino X2 features https://www.microchip.com/wwwproducts/en/ATECC608A[ATECC608]
 
 image::https://raw.githubusercontent.com/neoautus/Adelino/master/Adelino_X2.jpg[Adelino X2]
 
-These are in-detail Adelino X2 PCBs front and back sides, compared with Adelino X1. Notice the nested ATmega32U4 footprints, for QFN44 (smaller and cheaper) and TQFP44 (bigger and $2 more expensive).
+These are in-detail Adelino X2 PCBs front and back sides, compared with Adelino X1. Notice the nested ATmega32U4 footprints, for QFN44 (smaller and cheaper) and TQFP44 (bigger and $2 more expensive), and also all vias exposed making it easier to acquire signals.
 
 image::https://raw.githubusercontent.com/neoautus/Adelino/master/Adelino_X2_PCB.jpg[Adelino X2 PCBs]
 
