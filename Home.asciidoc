@@ -17,11 +17,12 @@ Adelino is a _dual-microcontroller_ development board based on ATmega32U4 and ES
 * *Grove modules*: Two http://wiki.seeedstudio.com/Grove_System/[Grove] connectors available to use a huge number of  modules, like sensors, switches, relays, displays and more. Just plug and hack.
 * *Security*: On-board https://www.microchip.com/wwwproducts/en/ATECC608A[ATECC608] Cryptographic Coprocessor with secure key storage and many other features.
 
-== Adelino X1
+== Arduino Platform Support
 
-Adelino X1 is the first version of the board, aimed to test integration, assembling process, firmware and the overall concept. This PCB was assembled by SeeedStudio.
-
-image::https://raw.githubusercontent.com/neoautus/Adelino/master/Adelino_X1.jpg[Adelino X1]
+Arduino Platform and it's IDE are fully supported. Open your Arduino IDE, click on `File` > `Preferences`, and copy below URL to Additional Boards Manager URLs:
+....
+http://adelino.cc/package_adelino_index.json
+....
 
 == Adelino X2
 
@@ -33,12 +34,11 @@ These are in-detail Adelino X2 PCBs front and back sides, compared with Adelino 
 
 image::https://raw.githubusercontent.com/neoautus/Adelino/master/Adelino_X2_PCB.jpg[Adelino X2 PCBs]
 
-== Arduino Platform Support
+== Adelino X1
 
-Arduino Platform and it's IDE are fully supported. Open your Arduino IDE, click on `File` > `Preferences`, and copy below URL to Additional Boards Manager URLs:
-....
-http://adelino.cc/package_adelino_index.json
-....
+Adelino X1 is the first version of the board, aimed to test integration, assembling process, firmware and the overall concept. This PCB was assembled by SeeedStudio.
+
+image::https://raw.githubusercontent.com/neoautus/Adelino/master/Adelino_X1.jpg[Adelino X1]
 
 == Copyright
 
