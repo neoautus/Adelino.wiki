@@ -24,6 +24,17 @@ Arduino Platform and it's IDE are fully supported. Open your Arduino IDE, click 
 http://adelino.cc/package_adelino_index.json
 ....
 
+== Windows Drivers
+
+We recommend using https://zadig.akeo.ie/[Zadig] to install and manage the USB serial drivers. *Zadig* is a Windows application that installs generic USB drivers. It's free and open source distributed under GPL licence. Zadig sources are part of ```libwdi``` and are available on https://github.com/pbatard/libwdi[libwdi github project].
+
+ 1. Download http://cdn.adelino.cc/downloads/zadig-2.4.exe[Zadig];
+ 2. Connect your Adelino board;
+ 3. Start `Zadig`
+ 4. Select `Options -> List All Devices`
+ 5. Select `Adelino` device from the list
+ 6. Click `Replace Driver`
+
 == Adelino X2
 
 Adelino X2 features https://www.microchip.com/wwwproducts/en/ATECC608A[ATECC608] cryptographic co-processor chip onboard (with secure hardware-based key storage), adds a full high speed SPI bridge between ESP-8266 and ATmega32U4 and a more efficient switching power supply. It also changes the GPIO Grove port to Serial and improves the compatibility with standard Arduino Leonardo libraries.
