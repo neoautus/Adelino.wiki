@@ -11,3 +11,7 @@ A prototipagem do Adelino foi bem _low-tech_, mas validou as principais ideias: 
 O circuito de reset por pulso viabiliza um design profissional do firmware, com suporte para múltiplos modos de operação, conforme o botão de reset seja segurado por intervalos de tempo progressivamente maiores. Em especial, viabiliza o famoso recurso "segure o botão de Reset 30 segundos para restaurar as configurações de fábrica", que é impossível num Arduino convencional.
 
 image:https://github.com/neoautus/Adelino/blob/3c1693bcec82b560b9bd5d12b19e202894d9a3f2/Pics/Prototipagem_adelino.jpg[Primeiro protótipo]
+
+Os ajustes do projeto não cessam com o primeiro _assembly_, como pode ser visto nas diversas correções feitas diretamente na placa do Adelino X1. E não, as pernas dos resistores _não_ tocam umas nas outras :)
+
+image:https://github.com/neoautus/Adelino/blob/8e0b6b31d25162fdb5376df632953300b474be1b/Pics/Patches_adelino_X1.jpg[Patches do Adelino X1]
