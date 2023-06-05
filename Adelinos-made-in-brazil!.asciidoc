@@ -8,7 +8,11 @@ Ele oferece uma infraestrutura completa para prototipação e montagem, possibil
 
 image:https://github.com/neoautus/Adelino/blob/b922bc37c927a2751306e73b9964bdd763ba2da1/Pics/Caixa_Adelinos_2.jpg[Adelinos by Labmaker]
 
+O LabMaker nos entregou os Adelinos numa caixa personalizada muito legal:
+
 image:https://github.com/neoautus/Adelino/blob/b922bc37c927a2751306e73b9964bdd763ba2da1/Pics/Caixa_Adelinos_3.jpeg[Família de Adelinos]
+
+Veja de perto os Adelinos nascidos em Foz do Iguaçu, no LabMaker:
 
 image:https://github.com/neoautus/Adelino/blob/7cafa9e4ec1e0ab3c8d7c7b138d2b99c29b771cf/Pics/Adelinos_festando%20(1).jpeg[Festa dos Adelinos]
 
