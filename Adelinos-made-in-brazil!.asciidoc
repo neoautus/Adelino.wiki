@@ -8,7 +8,7 @@ Ele oferece uma infraestrutura completa para prototipação e montagem, possibil
 
 image:https://github.com/neoautus/Adelino/blob/b922bc37c927a2751306e73b9964bdd763ba2da1/Pics/Caixa_Adelinos_2.jpg[Adelinos by Labmaker]
 
-O LabMaker nos entregou os Adelinos numa caixa personalizada muito legal:
+O LabMaker nos entregou os Adelinos em caixas personalizadas, com muito capricho:
 
 image:https://github.com/neoautus/Adelino/blob/b922bc37c927a2751306e73b9964bdd763ba2da1/Pics/Caixa_Adelinos_3.jpeg[Família de Adelinos]
 
