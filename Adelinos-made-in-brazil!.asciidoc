@@ -16,6 +16,10 @@ Adelinos nascidos em Foz do Iguaçu, no LabMaker:
 
 image:https://github.com/neoautus/Adelino/blob/7cafa9e4ec1e0ab3c8d7c7b138d2b99c29b771cf/Pics/Adelinos_festando%20(1).jpeg[Festa dos Adelinos]
 
+== Redução de Custos
+
+Devido ao cenário atual de custo elevado do dólar e pouca disponibilidade de alguns componentes, optamos por produzir uma versão de custo reduzido do Adelino, que não incorpora o coprocessador criptográfico ATECC608 e nem a fonte chaveada. Durante o projeto no Centelha, verificamos que essas duas características não são utililizadas com frequência e podem ser separadas em futuras versões estendidas do Adelino, por exemplo, _Adelino X3 Plus_ com ATECC608 populado na placa.
+
 Veja de perto a qualidade excepcional do assembly do LabMaker:
 
 image:https://github.com/neoautus/Adelino/blob/7cafa9e4ec1e0ab3c8d7c7b138d2b99c29b771cf/Pics/Adelino_validado_PTI%20(1).jpeg[Close-up do Adelino do Labmaker]
