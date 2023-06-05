@@ -1,0 +1,11 @@
+O desenvolvimento do Adelino e a implantação do projeto RedFi mostrou o potencial de mercado para o Adelino, assim como os desafios enormes encontrados para produção de um produto como este, que incorpora componentes importados e partes bastante específicas, difíceis de encontrar no mercado nacional. Isso demanda esforços para produzir em escala, reduzindo os riscos e melhorando os custos de aquisição dos componentes importados.
+
+== Centelha
+
+O Programa Centelha visa estimular a criação de empreendimentos inovadores e disseminar a cultura empreendedora no Brasil. Aos projetos selecionados, o Programa oferece capacitações, recursos financeiros e outros tipos de suporte, a fim de impulsionar a transformação de ideias em negócios de sucesso.
+
+*Com muita felicidade o Adelino foi aprovado neste programa!*
+
+Neste vídeo você verá um breve histórico do Adelino, problemas encontrados e desafios futuros:
+
+video:https://github.com/neoautus/Adelino/blob/1c3642be84487fba373dc19e7c23327deb66dffe/Pics/Adelino%20-%20Desafios%20Centelha.mp4[Video para Centelha]
