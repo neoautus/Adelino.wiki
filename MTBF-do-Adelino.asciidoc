@@ -1,6 +1,6 @@
 Durante o programa Centelha, diversos itens do projeto foram analisados e validados.
 
-Algumas delas não se mostraram práticas, como a inclusão de um leitor de cartão MicroSD, pois afetaria o tamanho da placa de circuito. O tamanho é uma das características mais interessantes do projeto, pois o Adelino é um "Arduino compacto": ao mesmo tempo que preserva o layout do Arduino, é muito menor que uma placa Arduino comum, abrindo um maior leque de aplicações.
+Alguns se mostraram inviáveis, como a inclusão de um leitor de cartão MicroSD, pois afetaria o tamanho da placa de circuito. O tamanho é uma das características mais interessantes do projeto, pois o Adelino é um "Arduino compacto": ao mesmo tempo que preserva o layout do Arduino, é muito menor que uma placa Arduino comum, abrindo um maior leque de aplicações.
 
 Outros itens, como a longevidade do ESP8266 no mercado, tando em termos de disponibilidade como em termos de adoção, foram ratificados.
 
