@@ -10,6 +10,8 @@ Tradicionalmente o MTBF é calculado com base nos tempos médios entre falhas de
 
 Dessa maneira, o MTBF calculado é uma estimativa, que poderá ser ratificado _pela vida real_ ou não. Em resumo, _o MTBF real de um produto acaba sendo descoberto a partir do uso, em condições reais de produção_.
 
+=== MTBF do Adelino: 750.000 horas
+
 O Adelino completou em outubro de 2022 um total de 24 meses em produção comercial, dentro do projeto RedFi. *Os dados obtidos permitem colocar o MTBF do Adelino em aproximadamente 750000 horas.* Atualmente (dados de Junho/2023) o TPOH do Adelino já ultrapassou 1 milhão de horas.
 
 image:https://github.com/neoautus/Adelino/blob/00777982fb23a2d8f35410d7799082722c48fc6e/Pics/Redfi_Instalado_salao.jpg[RedFi Instalado]
