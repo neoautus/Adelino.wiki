@@ -7,3 +7,7 @@ image:https://github.com/neoautus/Adelino/blob/fc120dba8df4f535369a6d85672dd64aa
 Estes são os lados dianteiro e traseiro do PCB Adelino X2, em comparação com o Adelino X1. Acabaram de chegar do Seeed Studio. Em breve teremos pranchas montadas Adelino X2. Observe as pegadas ATmega32U4 aninhadas, para QFN44 (menor e mais barato) e TQFP44 (maior e $ 2 mais caro).
 
 image:https://github.com/neoautus/Adelino/blob/fc120dba8df4f535369a6d85672dd64aab43ea7f/Adelino_X2.jpg[Adelino X2 PCBs]
+
+O Adelino X2 também tem uma surpresa na parte de trás: passou a incorporar traços da bandeira do Brasil, uma mensagem aos makers do Brasil e do mundo da presença do Brasil no mercado:
+
+image:https://github.com/neoautus/Adelino/blob/8e0b6b31d25162fdb5376df632953300b474be1b/Adelino_X2_PCB.jpg[Adelino X2 PCB]
