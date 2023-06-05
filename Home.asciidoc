@@ -21,7 +21,7 @@ Adelino é uma placa de desenvolvimento _dual-microcontroller_ baseada em ATmega
 
 A plataforma Arduino e seu IDE são totalmente suportados. Abra seu Arduino IDE, clique em `Arquivo` > `Preferências` e copie a URL abaixo para as URLs do Gerenciador de Placas Adicionais:
 ....
-http://adelino.cc/package_adelino_index.json
+https://raw.githubusercontent.com/neoautus/Adelino/762798ffd534436f3c28dc876ebc39256f0d5738/Platforms/Arduino/package_adelino_index.json
 ....
 
 == Drivers para Windows
