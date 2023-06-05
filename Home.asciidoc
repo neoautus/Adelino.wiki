@@ -2,35 +2,35 @@
 
 image:https://raw.githubusercontent.com/neoautus/Adelino/master/Docs/adelino_its_alive.gif[]
 
-Adelino is a _dual-microcontroller_ development board based on ATmega32U4 and ESP8266 (using ESP-12F WiFi module). It's inspired by Arduino Leonardo and Arduino Yún, with features like:
+Adelino é uma placa de desenvolvimento _dual-microcontroller_ baseada em ATmega32U4 e ESP8266 (usando o módulo WiFi ESP-12F). É inspirado no Arduino Leonardo e no Arduino Yún, com recursos como:
+* *Alta integração*: ATmega32U4 e ESP8266 possuem interconexões nativas on-board para barramentos Serial, SPI e I2C.
+* *Multi-master*: Ambos os microcontroladores possuem ciclos de vida totalmente independentes, podendo inicializar e operar sozinhos. Ao mesmo tempo, ambos os microcontroladores podem reiniciar e programar um ao outro. É possível escrever um bootloader de ESP8266 para ATmega32U4, bem como carregar firmware de ATmega32U4 para ESP8266.
+* *Bootloader de modo duplo*: O bootloader ATmega32U4 controla as conexões USB e a programação para ATmega32U4 _e_ ESP8266 _ao mesmo tempo_. Não há necessidade de botões de pressão ou reinicializações. Apenas aponte `avrdude` _ou_ `esptool` para a porta USB e carregue seu firmware. O bootloader lida com ambos.
+* *Reinicialização em vários estágios*: reinicialização de software e amigável ao desenvolvimento que controla as ações sequencialmente:
+   - Resetar ATmega32U4;
+   - Forçar execução do bootloader. Muito útil com um sketch bugado no ATmega32U4;
+   - Resetar ESP8266;
+   - Solicitar reconfiguração do ESP8266;
+   - Restaurar o software no ESP8266 para os padrões de fábrica;
+   - Claro, os modos podem ser personalizados via bootloader.
+* *Módulos Grove*: Dois conectores http://wiki.seeedstudio.com/Grove_System/[Grove] disponíveis para usar um grande número de módulos, como sensores, interruptores, relés, monitores e muito mais. Basta conectar e hackear.
+* *Segurança*: Coprocessador criptográfico https://www.microchip.com/wwwproducts/en/ATECC608A[ATECC608] com armazenamento seguro de chaves e muitos outros recursos.
 
-* *High integration*: ATmega32U4 and ESP8266 have on-board, native interconnections for Serial, SPI and I2C buses.
-* *Multi-master*: Both microcontrollers have fully independent lifecycles, being able to boot and operate by itself. At the same time, both microcontrollers can reset and program each other. It's possible to write a bootloader from ESP8266 to ATmega32U4, as well as load firmware from ATmega32U4 to ESP8266.
-* *Dual-mode bootloader*: ATmega32U4 bootloader handles the USB connections and programming for ATmega32U4 _and_ ESP8266 _at the same time_. No need for push buttons or resets. Just point `avrdude` _or_ `esptool` to USB port and upload your firmware. The bootloader handles both.
-* *Multi-stage reset*: Software and development-friendly reset which controls actions sequentially:
-  - Reset ATmega32U4;
-  - Avoid sketch and keep bootloader running. Very useful with a messed USB sketch on ATmega32U4;
-  - Reset ESP8266;
-  - Request ESP8266 reconfiguration;
-  - Restore ESP8266 software to factory defaults;
-  - Of course, modes can be customized via bootloader.
-* *Grove modules*: Two http://wiki.seeedstudio.com/Grove_System/[Grove] connectors available to use a huge number of  modules, like sensors, switches, relays, displays and more. Just plug and hack.
-* *Security*: On-board https://www.microchip.com/wwwproducts/en/ATECC608A[ATECC608] Cryptographic Coprocessor with secure key storage and many other features.
+== Suporte à plataforma Arduino
 
-== Arduino Platform Support
-
-Arduino Platform and it's IDE are fully supported. Open your Arduino IDE, click on `File` > `Preferences`, and copy below URL to Additional Boards Manager URLs:
+A plataforma Arduino e seu IDE são totalmente suportados. Abra seu Arduino IDE, clique em `Arquivo` > `Preferências` e copie a URL abaixo para as URLs do Gerenciador de Placas Adicionais:
 ....
 http://adelino.cc/package_adelino_index.json
 ....
 
-== Windows Drivers
+== Drivers para Windows
 
-We recommend using https://zadig.akeo.ie/[Zadig] to install and manage the USB serial drivers. *Zadig* is a Windows application that installs generic USB drivers. It's free and open source distributed under GPL licence. Zadig sources are part of ```libwdi``` and are available on https://github.com/pbatard/libwdi[libwdi github project].
+Recomendamos usar https://zadig.akeo.ie/[Zadig] para instalar e gerenciar os drivers seriais USB. *Zadig* é um aplicativo do Windows que instala drivers USB genéricos. É gratuito e de código aberto distribuído sob licença GPL. Os fontes do Zadig fazem parte do ```libwdi``` e estão disponíveis em https://github.com/pbatard/libwdi[libwdi github project].
 
- 1. Download http://cdn.adelino.cc/downloads/zadig-2.4.exe[Zadig];
- 2. Connect your Adelino board;
- 3. Start `Zadig`
- 4. Select `Options -> List All Devices`
- 5. Select `Adelino` device from the list
- 6. Click `Replace Driver`
+ 1. Baixe o http://cdn.adelino.cc/downloads/zadig-2.4.exe[Zadig];
+ 2. Conecte sua placa Adelino;
+ 3. Rode o `Zadig`
+ 4. Selecione `Options -> List All Devices`
+ 5. Selecione `Adelino` device from the list
+ 6. Clique em `Replace Driver`
+ 7. Pronto!
