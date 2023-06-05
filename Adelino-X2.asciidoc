@@ -1,8 +1,9 @@
+Adelino X2 incorpora o coprocessador criptográfico https://www.microchip.com/wwwproducts/en/ATECC608A[ATECC608] fabricado pela Microchip, adiciona uma ponte SPI de alta velocidade entre ESP8266 e ATmega32U4 e uma fonte chaveada mais eficiente. O conector Grove GPIO também foi modificado para Serial melhorando a compatibilidade com bibliotecas do Arduino Leonardo.
 
-Adelino X2 features https://www.microchip.com/wwwproducts/en/ATECC608A[ATECC608] cryptographic co-processor chip onboard (with secure hardware-based key storage), adds a full high speed SPI bridge between ESP-8266 and ATmega32U4 and a more efficient switching power supply. It also changes the GPIO Grove port to Serial and improves the compatibility with standard Arduino Leonardo libraries.
+O ATECC608 é um coprocessador de criptografia avançado, com diferenciais como enclave de armazenamento seguro de chaves criptográficas, permitindo a aplicação do Adelino em projetos IoT modernos e seguros.
 
 image:https://github.com/neoautus/Adelino/blob/fc120dba8df4f535369a6d85672dd64aab43ea7f/Eagle/AdelinoR2_sch.png[link="https://raw.githubusercontent.com/neoautus/Adelino/master/Eagle/AdelinoR2_sch.png"]
 
-These are Adelino X2 PCBs front and back sides, compared with Adelino X1. They just arrived from Seeed Studio. Soon we'll get Adelino X2 assembled boards. Notice the nested ATmega32U4 footprints, for QFN44 (smaller and cheaper) and TQFP44 (bigger and $2 more expensive).
+Estes são os lados dianteiro e traseiro do PCB Adelino X2, em comparação com o Adelino X1. Acabaram de chegar do Seeed Studio. Em breve teremos pranchas montadas Adelino X2. Observe as pegadas ATmega32U4 aninhadas, para QFN44 (menor e mais barato) e TQFP44 (maior e $ 2 mais caro).
 
 image:https://github.com/neoautus/Adelino/blob/fc120dba8df4f535369a6d85672dd64aab43ea7f/Adelino_X2.jpg[Adelino X2 PCBs]
