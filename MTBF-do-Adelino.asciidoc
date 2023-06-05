@@ -12,6 +12,6 @@ Dessa maneira, o MTBF calculado é uma estimativa, que poderá ser ratificado _p
 
 === MTBF do Adelino: 750.000 horas
 
-O Adelino completou em outubro de 2022 um total de 24 meses em produção comercial, dentro do projeto RedFi. *Os dados obtidos permitem colocar o MTBF do Adelino em aproximadamente 750000 horas.* Atualmente (dados de Junho/2023) o TPOH do Adelino já ultrapassou 1 milhão de horas.
+O Adelino completou em setembro de 2022 um total de 24 meses em produção comercial, dentro do projeto RedFi. *Os dados obtidos permitem colocar o MTBF do Adelino em aproximadamente 750000 horas.* Atualmente (dados de Junho/2023) o _TPOH_ do Adelino já ultrapassou 1 milhão de horas.
 
 image:https://github.com/neoautus/Adelino/blob/00777982fb23a2d8f35410d7799082722c48fc6e/Pics/Redfi_Instalado_salao.jpg[RedFi Instalado]
