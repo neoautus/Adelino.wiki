@@ -1,4 +1,4 @@
-O projeto do Adelino foi pensado em função de um desafio: controlar grande número de ar-condicionados, de diversas marcas, em uma instituição grande, com prédio próprio, em diversos andares e ambientes, de maneira integrada e prática. Tudo isso sem destoar com o ambiente corporativo/comercial, com baixíssima necessidade de manutenção.
+O projeto do Adelino foi pensado em função de um desafio: controlar grande número de ar-condicionados, de diversas marcas, em uma instituição grande, com prédio próprio, em diversos andares e ambientes, de maneira integrada e prática. Tudo isso sem destoar visualmente do ambiente corporativo/comercial, com baixíssima necessidade de manutenção.
 
 A partir dessas premissas foi pensado o produto RedFi, que faz uso do Adelino, com capacidade WiFi, além de incorporar outros recursos, como um farol infravermelho de alta potência.
 
