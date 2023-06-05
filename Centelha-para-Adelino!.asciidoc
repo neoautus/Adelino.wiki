@@ -9,3 +9,7 @@ O Programa Centelha visa estimular a criação de empreendimentos inovadores e d
 Neste vídeo você verá um breve histórico do Adelino, problemas encontrados e desafios futuros:
 
 image:https://github.com/neoautus/Adelino/blob/386a87f2f17d708814a507fbaddb30ef18a450f6/Pics/Video%20Centelha.jpg[link=https://youtu.be/wIDfvY01bVQ]
+
+== Você também pode participar do Programa Centelha
+
+Saiba mais em: https://www.programacentelha.com.br/[https://www.programacentelha.com.br/]
