@@ -8,6 +8,8 @@ image:https://github.com/neoautus/Adelino/blob/fc120dba8df4f535369a6d85672dd64aa
 
 A prototipagem do Adelino foi bem _low-tech_, mas validou as principais ideias: a interligação com ESP8266 e o circuito de Reset por pulso, que possibilita tanto realizar o reset do microcontrolador, quanto fazer a leitura do interruptor momentos mais tarde.
 
+image:https://github.com/neoautus/Adelino/blob/a35285ec41ca65e62606b5a91dac9943b82a4318/Pics/Reset_pulso.png[Reset por pulso]
+
 O circuito de reset por pulso viabiliza um design profissional do firmware, com suporte para múltiplos modos de operação, conforme o botão de reset seja segurado por intervalos de tempo progressivamente maiores. Em especial, viabiliza o famoso recurso "segure o botão de Reset 30 segundos para restaurar as configurações de fábrica", que é impossível num Arduino convencional.
 
 image:https://github.com/neoautus/Adelino/blob/3c1693bcec82b560b9bd5d12b19e202894d9a3f2/Pics/Prototipagem_adelino.jpg[Primeiro protótipo]
