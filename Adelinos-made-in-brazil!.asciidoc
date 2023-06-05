@@ -18,7 +18,7 @@ image:https://github.com/neoautus/Adelino/blob/7cafa9e4ec1e0ab3c8d7c7b138d2b99c2
 
 == Redução de Custos
 
-Devido ao cenário atual de custo elevado do dólar e pouca disponibilidade de alguns componentes, optamos por produzir uma versão de custo reduzido do Adelino, que não incorpora o coprocessador criptográfico ATECC608 e nem a fonte chaveada. Durante o projeto no Centelha, verificamos que essas duas características não são utilizadas com frequência e podem ser separadas em futuras versões extendidas do Adelino, por exemplo, _Adelino X3plus_ com ATECC608 populado na placa.
+Devido ao cenário atual de custo elevado do dólar e pouca disponibilidade de alguns componentes, optamos por produzir uma versão de custo reduzido do Adelino, que não incorpora o coprocessador criptográfico ATECC608 e nem a fonte chaveada. Durante o projeto no Centelha, verificamos que essas duas características não são utilizadas com frequência e podem ser separadas em futuras versões extendidas do Adelino, por exemplo, _Adelino X3plus_ com ATECC608 populado na placa. _A proteção contra transientes e surtos de energia usando TVS são importantes no Brasil e foram mantidas._
 
 Isso não diminuiu a qualidade do produto. Veja de perto a qualidade excepcional de produção do LabMaker:
 
