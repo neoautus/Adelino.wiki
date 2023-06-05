@@ -3,6 +3,7 @@
 image:https://raw.githubusercontent.com/neoautus/Adelino/master/Docs/adelino_its_alive.gif[]
 
 Adelino é uma placa de desenvolvimento _dual-microcontroller_ baseada em ATmega32U4 e ESP8266 (usando o módulo WiFi ESP-12F). É inspirado no Arduino Leonardo e no Arduino Yún, com recursos como:
+
 * *Alta integração*: ATmega32U4 e ESP8266 possuem interconexões nativas on-board para barramentos Serial, SPI e I2C.
 * *Multi-master*: Ambos os microcontroladores possuem ciclos de vida totalmente independentes, podendo inicializar e operar sozinhos. Ao mesmo tempo, ambos os microcontroladores podem reiniciar e programar um ao outro. É possível escrever um bootloader de ESP8266 para ATmega32U4, bem como carregar firmware de ATmega32U4 para ESP8266.
 * *Bootloader de modo duplo*: O bootloader ATmega32U4 controla as conexões USB e a programação para ATmega32U4 _e_ ESP8266 _ao mesmo tempo_. Não há necessidade de botões de pressão ou reinicializações. Apenas aponte `avrdude` _ou_ `esptool` para a porta USB e carregue seu firmware. O bootloader lida com ambos.
