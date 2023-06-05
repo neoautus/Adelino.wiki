@@ -34,19 +34,3 @@ We recommend using https://zadig.akeo.ie/[Zadig] to install and manage the USB s
  4. Select `Options -> List All Devices`
  5. Select `Adelino` device from the list
  6. Click `Replace Driver`
-
-== Adelino X2
-
-Adelino X2 features https://www.microchip.com/wwwproducts/en/ATECC608A[ATECC608] cryptographic co-processor chip onboard (with secure hardware-based key storage), adds a full high speed SPI bridge between ESP-8266 and ATmega32U4 and a more efficient switching power supply. It also changes the GPIO Grove port to Serial and improves the compatibility with standard Arduino Leonardo libraries.
-
-image::https://raw.githubusercontent.com/neoautus/Adelino/master/Adelino_X2.jpg[Adelino X2]
-
-These are in-detail Adelino X2 PCBs front and back sides, compared with Adelino X1. Notice the nested ATmega32U4 footprints, for QFN44 (smaller and cheaper) and TQFP44 (bigger and $2 more expensive), and also all vias exposed making it easier to acquire signals.
-
-image::https://raw.githubusercontent.com/neoautus/Adelino/master/Adelino_X2_PCB.jpg[Adelino X2 PCBs]
-
-== Adelino X1
-
-Adelino X1 is the first version of the board, aimed to test integration, assembling process, firmware and the overall concept. This PCB was assembled by SeeedStudio.
-
-image::https://raw.githubusercontent.com/neoautus/Adelino/master/Adelino_X1.jpg[Adelino X1]
