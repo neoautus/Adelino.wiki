@@ -1,0 +1,14 @@
+O projeto do Adelino foi pensado em função de um desafio: controlar grande número de ar-condicionados, de diversas marcas, em uma instituição grande, com prédio próprio, em diversos andares e ambientes, de maneira integrada e prática. Tudo isso sem destoar com o ambiente corporativo/comercial, com baixíssima necessidade de manutenção.
+
+A partir dessas premissas foi pensado o produto RedFi, que faz uso do Adelino, com capacidade WiFi, além de incorporar outros recursos, como um farol infravermelho de alta potência.
+
+== O RedFi
+
+image:https://github.com/neoautus/Adelino/blob/00777982fb23a2d8f35410d7799082722c48fc6e/Pics/Redfi_Instalado_salao.jpg[RedFi Instalado]
+
+A solução final envolveu adotar o mesmo case plástico utilizado para detectores de presença, permanecendo discreto no ambiente e facilitando a instalação por qualquer profissional da área elétrica.
+
+O produto aplicou o Adelino em conjunto com uma placa extra, desenvolvida especialmente para este projeto, desenhada para difusão do sinal infravermelho de controle, sinalização de status e mensuração de condições de temperatura e humidade.
+
+image:https://github.com/neoautus/Adelino/blob/d53c72163601f95dbd19e579ef816a0fdbd4c53a/Pics/Redfi_produto.png[Produto RedFi]
+
