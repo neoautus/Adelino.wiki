@@ -50,10 +50,3 @@ image::https://raw.githubusercontent.com/neoautus/Adelino/master/Adelino_X2_PCB.
 Adelino X1 is the first version of the board, aimed to test integration, assembling process, firmware and the overall concept. This PCB was assembled by SeeedStudio.
 
 image::https://raw.githubusercontent.com/neoautus/Adelino/master/Adelino_X1.jpg[Adelino X1]
-
-== Copyright
-
-image:https://i.creativecommons.org/l/by-nd/4.0/88x31.png[]
-
-This work is licensed under a http://creativecommons.org/licenses/by-nd/4.0/[Creative Commons Attribution-NoDerivatives 4.0 International License].
-
