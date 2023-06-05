@@ -8,7 +8,7 @@ Porém, um item em especial nos chamou a atenção: o MTBF do Adelino.
 
 == MTBF
 
-Tradicionalmente o MTBF é calculado com base nos tempos médios entre falhas de todos os componentes presentes no sistema, porém, é um parâmetro difícil de mensurar, pois é dependente do cenário de aplicação, montagem, além de outros fatores. Assim, uma placa que teria um MTBF muito alto, pode ter um tempo de vida curto num ambiente com alta humidade, ou transientes de energia, por exemplo.
+Tradicionalmente o MTBF é calculado com base nos tempos médios entre falhas de todos os componentes presentes no sistema, porém, é um parâmetro difícil de mensurar, pois ele _também_ é dependente do cenário de aplicação, montagem, além de outros fatores. Assim, uma placa que teria um MTBF muito alto, pode ter um tempo de vida curto num ambiente com alta humidade, ou transientes de energia, por exemplo.
 
 Dessa maneira, o MTBF calculado "em laboratório" é uma estimativa, que poderá ser ratificado _pela vida real_ ou não. Em resumo, _o MTBF real de um produto pode ser melhor estimado a partir do uso, em condições reais de produção_.
 
